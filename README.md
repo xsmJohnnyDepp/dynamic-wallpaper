@@ -258,6 +258,8 @@ $ for file in *.heic; do heif-convert $file ${file/%.heic/.jpg}; done
   </tr>
 </table>
 
+Neon Dystopia's [hour 16 wallpaper](images/neon-dystopia/16.jpg) now depicts a living-couture cultivation atelier. See the [theme notes](images/neon-dystopia/README.md) for the finalized design and source resolution.
+
 ### Common Issues
 
 **1. Wallpaper not changing** : If your wallpaper is not changing, then open an issue and show me the output of `echo $DESKTOP_SESSION`.

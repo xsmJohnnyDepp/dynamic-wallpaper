@@ -258,6 +258,8 @@ $ for file in *.heic; do heif-convert $file ${file/%.heic/.jpg}; done
   </tr>
 </table>
 
+Neon Dystopia 的 [16 點桌布](images/neon-dystopia/16.jpg)已更新為活體高訂培育室；定案設計與來源解析度見[主題說明](images/neon-dystopia/README.md)。
+
 ### 常見問題
 
 **1. 桌布沒有變更**：如果桌布沒有變更，請開 issue 並提供 `echo $DESKTOP_SESSION` 的輸出。
