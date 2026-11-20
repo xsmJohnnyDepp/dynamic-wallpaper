@@ -4,6 +4,11 @@
 
 This repository is a Bash-based dynamic wallpaper tool. The main runtime script is `dwall.sh`, which selects a wallpaper by current hour from `/usr/share/dynamic-wallpaper/images`; `install.sh` installs it as `/usr/bin/dwall`. Use `test.sh` for local, in-place testing before installation. `uninstall.sh` removes installed files. Wallpaper assets live under `images/<style>/`, where each style contains hour-based image files such as `0.jpg`, `6.jpg`, `12.png`, or `23.jpg`. Keep style names lowercase and descriptive, matching the directory name shown to users.
 
+## Image Generation and Editing
+
+1. Use the `imagegen` skill with its built-in `image_gen` tool first. Prefer GPT-Image-2.6 when the tool supports model selection. Otherwise, use the built-in default and record any model information you can verify.
+2. Use `OPENAI_API_KEY` to call the Image API only when the built-in tool cannot complete the task. Specify `gpt-image-2.6-sunburst` by default for API fallback. If the task requires confirmed use of GPT-Image-2.6 and the built-in tool cannot meet that requirement, use the same fallback.
+
 ## Build, Test, and Development Commands
 
 There is no compile step. Use these commands from the repository root:

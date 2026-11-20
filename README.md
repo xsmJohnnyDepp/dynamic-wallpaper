@@ -258,7 +258,7 @@ $ for file in *.heic; do heif-convert $file ${file/%.heic/.jpg}; done
   </tr>
 </table>
 
-Neon Dystopia's [hour 16 wallpaper](images/neon-dystopia/16.jpg) now depicts a living-couture cultivation atelier. See the [theme notes](images/neon-dystopia/README.md) for the finalized design and source resolution.
+Neon Dystopia includes a living-couture cultivation atelier, a private residency adjudication room, a dusk window alcove inside a climate-engine tower, and a tasting restaurant that reconstructs lost orchard flavors. [Hour 16](images/neon-dystopia/16.jpg) · [Hour 17](images/neon-dystopia/17.jpg) · [Hour 18](images/neon-dystopia/18.jpg) · [Hour 19](images/neon-dystopia/19.jpg) · [Theme notes](images/neon-dystopia/README.md)
 
 ### Common Issues
 
