@@ -9,6 +9,15 @@
 - `15` 為蛋白培養廠記憶俱樂部，`16` 為活體高訂培育室，`17` 為私人身分裁決室，`18` 為氣候引擎塔的窗邊等候凹室，`19` 為風味重建餐廳。`20` 保留城市 OS 系列。
 - 完整時段與研究見 [主題 brief 的現況對照](task-blade-runner-2049.md#現況對照)。該文件另保留早期配置提案，不代表現行檔案映射。
 
+## 15 點定案：蛋白培養廠記憶俱樂部
+
+2026-11-24 定案，正式檔為 [15.jpg](15.jpg)。酒紅紗幔圍住下沉圓形舞台，左側玻璃後可見仍在運作的乳白培養槽，右側退役高壓罐改為包廂。銀灰短髮人物微側站立並直視鏡頭，穿銀灰低寬單肩短禮服、煙灰薄褲襪與銀色尖頭高跟鞋。
+
+![15 點的蛋白培養廠記憶俱樂部](15.jpg)
+
+- 以選定的 v7 作為參考，透過 Image API 的 `gpt-image-2.6-sunburst` 直接生成 3840×2160 sRGB PNG。正式檔以原尺寸轉存為 sRGB JPEG，quality 97、4:4:4。[v7 參考圖](_trials/15-memory-club-face-reference-full-body-v7-soft-light-smoke-tights.png) · [原生 4K PNG](_trials/15-memory-club-final-4k.png) · [定案提示詞](_trials/15-memory-club-final-4k-prompt.txt)
+- 舊版檔案保存在本機試作區。[前一版記憶俱樂部](_trials/15-memory-club-c-s3-v1k-3840.jpg) · [舊版城市 OS](_trials/15-before-memory-club.jpg)
+
 ## 16 點定案：活體高訂培育室
 
 2026-11-11 定案，正式檔為 [`16.jpg`](16.jpg)。
