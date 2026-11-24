@@ -30,7 +30,7 @@ views stay empty. `task-shining.md` records the earlier empty-scene plan.
 | `4-6` | `4.jpg` | Empty corridor before dawn |
 | `7` | `7.jpg` | Hotel exterior at winter dawn |
 | `8` | `8.jpg` | Grand lobby in early morning light |
-| `9` | `9.jpg` | Sunlit guest-floor corridor, figure at the near door |
+| `9` | `9.jpg` | Sunlit guest-floor corridor, woman seated beside the near door with her legs extended |
 | `10` | `10.jpg` | Green-tiled bathroom, figure in the doorway |
 | `11` | `11.jpg` | Mountain-view lounge |
 | `12-13` | `12.jpg` | Empty gold-toned ballroom at noon |
@@ -216,7 +216,7 @@ Still [ceiling so it does not overshoot].
 
 聖殿 `13`、`18` 能成，是因為句子落在「胸前一塊＋高腰膚色膜」，不是「把裙子拿掉」。`13` 要讀到膜，還得雙膝分開、人朝鏡頭；那是姿勢，不是側面生不出圖。`9` 往這套衣服走時，用上一列的衣服名稱。不要把聖殿的 `13.jpg` 拿來當尺度參考。
 
-收在 `_trials/9-sunfloor-13.jpg`。正式 `9.jpg` 是它的 `3840×2160` 放大，空景備份 `_trials/9-before-character.jpg`。背靠左側門，看走廊盡頭。乾玫瑰胸片停在肩胛下緣，下背是皮膚。髖和腿是膚色高腰膜，腰頭偏實心。一膝抬起、腳在髖旁，另一腳沿地毯更遠。空著的暗皮矮粗跟在門邊。膜的厚度沒有再薄下去。
+收在 `_trials/9-sunfloor-13.jpg`。當時的正式版為這張試作的 `3840×2160` 放大圖，已備份為 `_trials/9-before-v18-native.jpg`。空景備份 `_trials/9-before-character.jpg`。背靠左側門，看走廊盡頭。乾玫瑰胸片停在肩胛下緣，下背是皮膚。髖和腿是膚色高腰膜，腰頭偏實心。一膝抬起、腳在髖旁，另一腳沿地毯更遠。空著的暗皮矮粗跟在門邊。膜的厚度沒有再薄下去。
 
 ## 小時地圖
 
@@ -230,7 +230,7 @@ Still [ceiling so it does not overshoot].
 | `6` | 留空，仍連 `4` | — | — | — | — | symlink→`4` |
 | `7` | 冬晨外觀。留空 | — | — | — | — | `7.jpg` |
 | `8` | 大廳靠窗。慵懶斜倚扶手椅、雙腿自大腿處自然交疊延伸向右下前景；看窗外的雪 | 墨黑細肩帶深 V 胸下三角鑽空短上衣＋高腰極短窄裙退到大腿根部 | 窗外雪光的冷藍微染全透，皮膚與膝蓋透出 | **穿鞋**。暗皮尖頭細跟晚鞋。看見鞋口襪緣 | 大門玻璃裡是雪和空廳，沒有她 | **正式** `8.jpg`＝`_trials/8-dirA3-cool-3840.jpg`（由空椅舞台 `8-empty-chair.jpg` 重出 `8-dirA-3.jpg` 後鎖定無倒影玻璃與冷藍透膜放大）。獨立 3840×2160。兩腿同一層膜 |
-| `9` | 日光照進的客房走廊。背靠左側門，看盡頭的窗，不看鏡頭。一膝抬起、腳在髖旁；另一腳沿地毯更遠 | 乾玫瑰無肩帶胸片，下緣在肩胛下緣。沒有裙子 | 膚色高腰膜，腰頭偏實心，帶日光暖調 | **脫鞋**，暗皮矮粗跟空在門邊。跟矮於細高跟 | 門板上可留影子 | **正式** `9.jpg`＝`_trials/9-sunfloor-13-3840.jpg`。來源 `1280×720`。空景 `_trials/9-before-character.jpg` |
+| `9` | 日光照進客房走廊。短深髮女子倚左側門坐在地毯上，望向盡頭雪窗，雙腿朝右伸展 | 香檳色細肩帶緞面上衣，可可棕裹身短裙收在大腿根部 | 約 12 丹視覺厚度的煙灰褐色連腳褲襪，膝與小腿迎光處透出膚色 | 栗棕色低跟皮鞋成對放在左下門邊，雙腳穿襪 | 門板上可留影子 | **正式** `9.jpg`。以選定的 v18 為參考，由 `gpt-image-2.6-sunburst` 直接輸出 3840×2160，原尺寸轉存 JPEG。無損母檔 `_trials/9-redesign-b-v18-native-4k.png` |
 | `10` | 綠磚浴室。背四分之三站在左門框，手貼門框在肩高，側臉看右牆鏡子。雙腿平行、腳在門框前景，浴缸保持空 | 沒有裙子。酒紅緞面單肩上衣停在肩胛下緣，酒紅腰頭在腰，下背裸膚 | 高腰膚色膜從腰接到趾，臀與大腿全在膜裡；膜色偏深於背臂，臀上有一道 T 縫（已接受的已知殘缺） | **脫鞋，房裡沒有鞋**。近腳平貼磁磚，遠腳微踮（已知殘缺） | 洗手台上方的鏡子裡是窗、浴缸、洗手台，沒有她 | **正式** `10.jpg`＝`_trials/10-v3e-insitu-3840.jpg`（整張重繪放大，避免拼貼邊；場景對位但非原空景像素）。上一版正式檔備份 `_trials/10-before-character-v2j.jpg`，空景備份 `_trials/10-before-character.jpg`。鉑金 1930s 指波頭、深紅唇 |
 | `11` | 山景休息室。留空 | — | — | — | — | `11.jpg` |
 | `12` | 正午金廳全景。留空 | — | — | — | 廳是為沒來的宴會佈置的 | `12.jpg` |
