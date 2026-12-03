@@ -16,29 +16,32 @@ and stone fireplace documented for [The Ahwahnee Great Lounge][ahwahnee]. Film
 production-design cues were described textually; film stills were not used as
 image inputs.
 
-The shipped masters are still empty rooms. The character brief below is the
-next pass: some hours gain one original adult woman, and the wide establishing
-views stay empty. `task-shining.md` records the earlier empty-scene plan.
+The current sequence includes both empty interiors and scenes with original
+adult characters. Wide establishing views stay empty. `task-shining.md`
+records the earlier empty-scene plan.
 
 ### Hourly sequence (current masters)
 
-16 physical `3840x2160` JPG files and 8 relative symlinks:
+18 physical `3840x2160` JPG files and 6 relative symlinks:
 
 | Hours | Image | Scene |
 |---|---|---|
 | `0-3` | `0.jpg` | Isolated hotel exterior at midnight |
-| `4-6` | `4.jpg` | Empty corridor before dawn |
+| `4` | `4.jpg` | Empty corridor before dawn |
+| `5` | `5.jpg` | Guest-floor corridor, figure standing in a doorway |
+| `6` | `4.jpg` | Empty corridor before dawn |
 | `7` | `7.jpg` | Hotel exterior at winter dawn |
 | `8` | `8.jpg` | Grand lobby in early morning light |
 | `9` | `9.jpg` | Sunlit guest-floor corridor, woman seated beside the near door with her legs extended |
 | `10` | `10.jpg` | Green-tiled bathroom, figure in the doorway |
 | `11` | `11.jpg` | Mountain-view lounge |
-| `12-13` | `12.jpg` | Empty gold-toned ballroom at noon |
+| `12` | `12.jpg` | Empty gold-toned ballroom at noon |
+| `13` | `13.jpg` | Gold-toned ballroom, woman pausing at the bar and looking toward the snowy windows |
 | `14` | `14.jpg` | Snow-covered hedge maze |
 | `15` | `15.jpg` | Hotel driveway during a blizzard |
 | `16` | `16.jpg` | Red-toned elevator lobby |
 | `17` | `17.jpg` | Haunted ballroom and bar at dusk |
-| `18` | `18.jpg` | Empty bar counter close-up |
+| `18` | `18.jpg` | Gold-toned bar at dusk, woman on a red stool with oxblood slingbacks on the carpet |
 | `19` | `19.jpg` | Red art-deco restroom |
 | `20-21` | `20.jpg` | Haunted ballroom at night |
 | `22-23` | `22.jpg` | Decayed hotel and red-lit entrance |
@@ -47,7 +50,6 @@ views stay empty. `task-shining.md` records the earlier empty-scene plan.
 
 - `1.jpg`, `2.jpg`, `3.jpg` -> `0.jpg`
 - `6.jpg` -> `4.jpg`
-- `13.jpg` -> `12.jpg`
 - `21.jpg` -> `20.jpg`
 - `23.jpg` -> `22.jpg`
 
@@ -220,7 +222,7 @@ Still [ceiling so it does not overshoot].
 
 ## 小時地圖
 
-現況都是空景底板。有人的小時從零重做近景，不要拿遠景空景當構圖鎖。
+小時地圖列出正式圖與預定方向。要加入人物的小時，從零設計符合場景尺度的近景。
 
 | 小時 | 場景與姿勢 | 下襬 | 襪（全透，配這一景） | 腳 | 鬼的證據 | 現況 |
 |---|---|---|---|---|---|---|
@@ -234,19 +236,19 @@ Still [ceiling so it does not overshoot].
 | `10` | 綠磚浴室。背四分之三站在左門框，手貼門框在肩高，側臉看右牆鏡子。雙腿平行、腳在門框前景，浴缸保持空 | 沒有裙子。酒紅緞面單肩上衣停在肩胛下緣，酒紅腰頭在腰，下背裸膚 | 高腰膚色膜從腰接到趾，臀與大腿全在膜裡；膜色偏深於背臂，臀上有一道 T 縫（已接受的已知殘缺） | **脫鞋，房裡沒有鞋**。近腳平貼磁磚，遠腳微踮（已知殘缺） | 洗手台上方的鏡子裡是窗、浴缸、洗手台，沒有她 | **正式** `10.jpg`＝`_trials/10-v3e-insitu-3840.jpg`（整張重繪放大，避免拼貼邊；場景對位但非原空景像素）。上一版正式檔備份 `_trials/10-before-character-v2j.jpg`，空景備份 `_trials/10-before-character.jpg`。鉑金 1930s 指波頭、深紅唇 |
 | `11` | 山景休息室。留空 | — | — | — | — | `11.jpg` |
 | `12` | 正午金廳全景。留空 | — | — | — | 廳是為沒來的宴會佈置的 | `12.jpg` |
-| `13` | 同金廳改近。背四分之三沿舞池邊走，看吧台。髮束起 | 露出臀部下弧；布仍蓋住臀部上半 | 壁燈金透，膜一路貼到臀下弧，皮膚仍透出 | **穿鞋**。暗緞矮彎跟 | 拋光地板映出燈，沒有她的腿 | symlink→`12`，將拆 |
+| `13` | 金廳近景。背四分之三停在吧台旁，右手輕搭檯沿，側臉望向雪窗。棕髮低髮髻 | 午夜藍單肩緞面短洋裝，細縫襬線收在大腿根部附近 | 膚色超薄連腳褲襪，約 7–8 丹的視覺厚度，迎窗側帶淡煙燻藍柔光 | **穿鞋**。藍黑絲絨露跟晚鞋，細緞帶、矮錐跟，兩鞋落點稍微錯開 | 拋光木地板只映出窗光與壁燈，鞋底有接觸陰影 | **正式** `13.jpg`。以 v11 C 為參考，由 `gpt-image-2.6-sunburst` 直接輸出 3840×2160，原尺寸轉存 JPEG。無損母檔 `_trials/13-ballroom-walk-a-redesign-v11-c-native-4k.png`，原空景備份 `_trials/13-before-v11-c-native.jpg` |
 | `14` | 雪樹籬死路。人拉近到兩籬之間。背四分之三走向堵住的籬 | 露出臀部下弧；布仍蓋住臀部上半 | 雪徑冷灰藍，皮膚透出 | **穿鞋**。仍是晚鞋，不是雪靴 | 鞋周圍的雪是平的 | 空景 `14.jpg`，將拉近 |
 | `15` | 暴風雪車道。留空 | — | — | — | — | `15.jpg` |
 | `16` | 兩扇紅電梯門。坐左側紅椅，一腿伸向另一張空椅；看緊閉的紅門 | 下襬騎到大腿上段 | 紅門的薄紅，膝與膚色仍可讀 | **脫鞋，空鞋在椅腳**。伸出的那隻腳沿地毯，趾尖側面入鏡；腳掌貼地；膜蓋住趾腹 | 紅門門面映出對面的空椅，沒有她 | 空景 `16.jpg` |
 | `17` | 黃昏金廳全景。留空。空椅子就是其他的鬼 | — | — | — | — | `17.jpg` |
-| `18` | 吧台。側坐紅凳，一腿沿踏腳伸向燈；看那杯空酒 | 下襬在大腿上段；膝後有皺 | 吧台灯的暖金，皮膚透出 | **脫鞋，空鞋在凳下**。踏腳上的那隻腳朝燈，襪趾入鏡；膜蓋過趾腹與趾縫；腳掌不翻起 | 背後鏡子裡是燈、窗、酒瓶和空凳，沒有她 | 空景 `18.jpg`。這張先做 |
+| `18` | 黃昏金廳吧台。深棕指波短髮女子側坐紅凳，一手搭凳緣，側臉低望檯面上的空杯。左側雪窗透入冷光 | 低領黑緞單肩上衣帶弧形側腰開口，搭高腰短裙，近側大腿有倒 V 高衩 | 約 7–8 丹視覺厚度的黑色透膚連腳褲襪，暖燈下透出膚色，腳踝與輪廓可見淡炭黑色 | **脫鞋，深酒紅漆皮尖頭露跟鞋成對放在凳下偏右**。細後帶配仿古黃銅扣，細跟約 4.5 cm。近腳前腳掌搭住凳桿，遠腳斜伸到吧台黃銅踏桿 | 身後黃銅框鏡面映出她所坐位置的空凳 | **正式** `18.jpg`。以 v7 鞋款 2 為構圖參考，由 `gpt-image-2.6-sunburst` 直接重繪全景，輸出原生 3840×2160。採用第 2 次原生輸出，以原尺寸轉存 sRGB JPEG（品質 97，4:4:4）。無損母檔 `_trials/18-bar-v7-shoes-2-oxblood-slingback-native-4k-v2.png`，提示詞 `_trials/18-bar-v7-shoes-2-oxblood-slingback-native-4k-v2-prompt.txt`，上一版正式檔備份 `_trials/18-before-v7-2-native-4k-v2.jpg`，原空景備份 `_trials/18-before-v5-one-shoulder-native.jpg` |
 | `19` | 紅色化妝室。側立在洗手台前，看鏡中的房間 | 大腿中段；髖仍蓋住 | 與 `16` 錯開：煙黑全透，紅光只浮在膜表面，皮膚仍透出 | **穿鞋**。暗皮矮跟，鞋口有襪緣 | 鏡子裡沒有她 | 空景 `19.jpg` |
 | `20` | 夜金廳。朝鏡頭走在舞池邊緣。全組只有這張看鏡頭 | 大腿中段；髖仍蓋住 | 夜的透膚黑，看得到皮膚 | **脫鞋，畫面裡沒有鞋**。腳朝鏡頭，趾腹與趾縫從黑膜裡可數 | 拋光地板映出燈和窗，沒有她的腿 | 空景 `20.jpg`，將重做 |
 | `21` | 夜金廳再空回來 | — | — | — | — | 不要再 symlink 到有人的 `20`；另存空景 |
 | `22` | 破敗飯店與紅門全貌。留空 | — | — | — | 紅光停在台階上 | `22.jpg` |
 | `23` | 紅門台階近景。側坐石階，一腿沿台階；看紅門 | 下襬騎到大腿上段 | 雪夜冷藍全透；紅光停在石階，不把小腿染成實心紅 | **脫鞋，畫面裡沒有鞋**。腳掌貼在石階上，趾尖沿台階入鏡；膜蓋住趾腹 | 腳邊的雪是平的 | symlink→`22`，將拆 |
 
-衣服色跟上表錯開即可，第一槍用文字寫，不要鎖死成同一套晚禮服。`18` 用黑衣配暖金襪，`20` 用暗金衣配透膚黑襪，避免衣服和襪同時吃掉房間的金。
+其他時段的服裝顏色可與上表錯開，第一版先用文字提示試產。`18` 用黑緞配超薄透膚黑襪與深酒紅鞋，`20` 規劃用暗金衣配透膚黑襪。
 
 ## 已驗證流程（沿用宇治／京都／聖殿）
 
