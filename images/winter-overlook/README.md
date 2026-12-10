@@ -42,7 +42,7 @@ records the earlier empty-scene plan.
 | `16` | `16.jpg` | Red-toned elevator lobby |
 | `17` | `17.jpg` | Haunted ballroom and bar at dusk |
 | `18` | `18.jpg` | Gold-toned bar at dusk, woman on a red stool with oxblood slingbacks on the carpet |
-| `19` | `19.jpg` | Red art-deco restroom |
+| `19` | `19.jpg` | Red Art Deco powder room, woman at the washbasin with her reflection pressing a palm to the glass |
 | `20-21` | `20.jpg` | Haunted ballroom at night |
 | `22-23` | `22.jpg` | Decayed hotel and red-lit entrance |
 
@@ -242,7 +242,7 @@ Still [ceiling so it does not overshoot].
 | `16` | 兩扇紅電梯門。坐左側紅椅，一腿伸向另一張空椅；看緊閉的紅門 | 下襬騎到大腿上段 | 紅門的薄紅，膝與膚色仍可讀 | **脫鞋，空鞋在椅腳**。伸出的那隻腳沿地毯，趾尖側面入鏡；腳掌貼地；膜蓋住趾腹 | 紅門門面映出對面的空椅，沒有她 | 空景 `16.jpg` |
 | `17` | 黃昏金廳全景。留空。空椅子就是其他的鬼 | — | — | — | — | `17.jpg` |
 | `18` | 黃昏金廳吧台。深棕指波短髮女子側坐紅凳，一手搭凳緣，側臉低望檯面上的空杯。左側雪窗透入冷光 | 低領黑緞單肩上衣帶弧形側腰開口，搭高腰短裙，近側大腿有倒 V 高衩 | 約 7–8 丹視覺厚度的黑色透膚連腳褲襪，暖燈下透出膚色，腳踝與輪廓可見淡炭黑色 | **脫鞋，深酒紅漆皮尖頭露跟鞋成對放在凳下偏右**。細後帶配仿古黃銅扣，細跟約 4.5 cm。近腳前腳掌搭住凳桿，遠腳斜伸到吧台黃銅踏桿 | 身後黃銅框鏡面映出她所坐位置的空凳 | **正式** `18.jpg`。以 v7 鞋款 2 為構圖參考，由 `gpt-image-2.6-sunburst` 直接重繪全景，輸出原生 3840×2160。採用第 2 次原生輸出，以原尺寸轉存 sRGB JPEG（品質 97，4:4:4）。無損母檔 `_trials/18-bar-v7-shoes-2-oxblood-slingback-native-4k-v2.png`，提示詞 `_trials/18-bar-v7-shoes-2-oxblood-slingback-native-4k-v2-prompt.txt`，上一版正式檔備份 `_trials/18-before-v7-2-native-4k-v2.jpg`，原空景備份 `_trials/18-before-v5-one-shoulder-native.jpg` |
-| `19` | 紅色化妝室。側立在洗手台前，看鏡中的房間 | 大腿中段；髖仍蓋住 | 與 `16` 錯開：煙黑全透，紅光只浮在膜表面，皮膚仍透出 | **穿鞋**。暗皮矮跟，鞋口有襪緣 | 鏡子裡沒有她 | 空景 `19.jpg` |
+| `19` | 紅色裝飾藝術風格化妝室。茶棕色波浪髮女子近正面站在左側瓷洗手台前，右手輕搭盆緣，視線落在鏡頭旁 | 梅紫絲縐細肩帶短洋裝，低胸垂領，腰部合身，裙襬落在大腿上段 | 約 8–9 丹視覺厚度的煙炭色透膚連腳褲襪，半透襪面延續到趾尖 | **穿鞋**。黑色 Nappa 露趾涼鞋，細踝帶、銀色小扣與約 35 mm 弧形矮跟 | 第一面鏡中的冷灰色倒影低頭直視觀者，一掌貼著玻璃。鏡外人物的手仍搭在洗手台上 | **正式** `19.jpg`。以 v6 場景和人物及 v8 鞋襪裁切為參考，由 `gpt-image-2.6-sunburst` 直接重繪全景，輸出原生 3840×2160。採用 v10 原尺寸轉存 sRGB JPEG（品質 97，4:4:4）。無損母檔 `_trials/19-red-dressing-room-v10-low-cowl-full-scene-native-4k.png`，提示詞 `_trials/19-red-dressing-room-v10-low-cowl-full-scene-prompt.txt`，原空景備份 `_trials/19-before-v10-low-cowl-native.jpg` |
 | `20` | 夜金廳。朝鏡頭走在舞池邊緣。全組只有這張看鏡頭 | 大腿中段；髖仍蓋住 | 夜的透膚黑，看得到皮膚 | **脫鞋，畫面裡沒有鞋**。腳朝鏡頭，趾腹與趾縫從黑膜裡可數 | 拋光地板映出燈和窗，沒有她的腿 | 空景 `20.jpg`，將重做 |
 | `21` | 夜金廳再空回來 | — | — | — | — | 不要再 symlink 到有人的 `20`；另存空景 |
 | `22` | 破敗飯店與紅門全貌。留空 | — | — | — | 紅光停在台階上 | `22.jpg` |
