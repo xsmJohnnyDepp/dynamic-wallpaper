@@ -33,7 +33,7 @@ records the earlier empty-scene plan.
 | `7` | `7.jpg` | Hotel exterior at winter dawn |
 | `8` | `8.jpg` | Grand lobby in early morning light |
 | `9` | `9.jpg` | Sunlit guest-floor corridor, woman seated beside the near door with her legs extended |
-| `10` | `10.jpg` | Green-tiled bathroom, figure in the doorway |
+| `10` | `10.jpg` | Green-tiled bathroom, a singer leans in from the doorway while the mirror shows the doorway empty |
 | `11` | `11.jpg` | Mountain-view lounge |
 | `12` | `12.jpg` | Empty gold-toned ballroom at noon |
 | `13` | `13.jpg` | Gold-toned ballroom, woman pausing at the bar and looking toward the snowy windows |
@@ -97,7 +97,7 @@ Hour `21` is a standalone copy of the original empty night ballroom.
 ### 剪裁
 
 - 預設：**兩件式短上衣＋短裾**。胸前或背後鑽空可留，當錯開項。
-- `10` 已定版取代原規劃：酒紅緞面單肩上衣停在肩胛下緣、高腰膚色膜從腰開始，酒紅腰頭在腰，詳見小時地圖。
+- `10` 採用象牙白菱格提花短浴袍，心形領口交疊，腰間的毛圈布自然垂褶，搭配炭黑透膚連腳褲襪。
 - 布料色跟場景錯開，不要 24 小時同一套骨白裙。可用骨白、黑、暗金、乾玫瑰。金和紅優先留給襪膜和房間，不要衣服、房間、襪三種同時燒成同一個顏色。
 - 相鄰有人的小時至少錯開：衣服色、剪裁、髮、妝、姿勢、視線、襪色、腳上有沒有鞋。
 - 背面小時頭髮束起或撥到遠側肩，否則臀下弧會被頭髮蓋住。
@@ -122,7 +122,7 @@ Hour `21` is a standalone copy of the original empty night ballroom.
 - 脫鞋：同一層膜連續蓋過趾腹和趾縫；趾頭是膜裡的趾頭。
 - 膚色槍用「腿對上腰／臂」。場景色用「膜對上這一廳的燈或牆，同時皮膚還在」。
 
-從下襬到趾頭是同一層膜。沒有下襬的小時（`10`）膜從腰開始。不要局部上色，不要在腳踝停住變成船型襪，不要腳尖一段變裸膚。
+從下襬到趾頭是同一層膜。不要局部上色，不要在腳踝停住變成船型襪，不要腳尖一段變裸膚。
 
 **不透明褲襠非必要。** 正面走來、封閉下襬時，不必為了露出褲襠去催開衩。錯的 T 縫（直線劃過股底）不如不畫。
 
@@ -234,7 +234,7 @@ Still [ceiling so it does not overshoot].
 | `7` | 冬晨外觀。留空 | — | — | — | — | `7.jpg` |
 | `8` | 大廳靠窗。慵懶斜倚扶手椅、雙腿自大腿處自然交疊延伸向右下前景；看窗外的雪 | 墨黑細肩帶深 V 胸下三角鑽空短上衣＋高腰極短窄裙退到大腿根部 | 窗外雪光的冷藍微染全透，皮膚與膝蓋透出 | **穿鞋**。暗皮尖頭細跟晚鞋。看見鞋口襪緣 | 大門玻璃裡是雪和空廳，沒有她 | **正式** `8.jpg`＝`_trials/8-dirA3-cool-3840.jpg`（由空椅舞台 `8-empty-chair.jpg` 重出 `8-dirA-3.jpg` 後鎖定無倒影玻璃與冷藍透膜放大）。獨立 3840×2160。兩腿同一層膜 |
 | `9` | 日光照進客房走廊。短深髮女子倚左側門坐在地毯上，望向盡頭雪窗，雙腿朝右伸展 | 香檳色細肩帶緞面上衣，可可棕裹身短裙收在大腿根部 | 約 12 丹視覺厚度的煙灰褐色連腳褲襪，膝與小腿迎光處透出膚色 | 栗棕色低跟皮鞋成對放在左下門邊，雙腳穿襪 | 門板上可留影子 | **正式** `9.jpg`。以選定的 v18 為參考，由 `gpt-image-2.6-sunburst` 直接輸出 3840×2160，原尺寸轉存 JPEG。無損母檔 `_trials/9-redesign-b-v18-native-4k.png` |
-| `10` | 綠磚浴室。背四分之三站在左門框，手貼門框在肩高，側臉看右牆鏡子。雙腿平行、腳在門框前景，浴缸保持空 | 沒有裙子。酒紅緞面單肩上衣停在肩胛下緣，酒紅腰頭在腰，下背裸膚 | 高腰膚色膜從腰接到趾，臀與大腿全在膜裡；膜色偏深於背臂，臀上有一道 T 縫（已接受的已知殘缺） | **脫鞋，房裡沒有鞋**。近腳平貼磁磚，遠腳微踮（已知殘缺） | 洗手台上方的鏡子裡是窗、浴缸、洗手台，沒有她 | **正式** `10.jpg`＝`_trials/10-v3e-insitu-3840.jpg`（整張重繪放大，避免拼貼邊；場景對位但非原空景像素）。上一版正式檔備份 `_trials/10-before-character-v2j.jpg`，空景備份 `_trials/10-before-character.jpg`。鉑金 1930s 指波頭、深紅唇 |
+| `10` | 綠磚浴室。深棕指波短髮的歌手從左側門口探身，一手扶門框，另一手持手帕停在唇邊，望向右牆鏡子 | 象牙白菱格提花短浴袍，交疊心形領口，腰間斜褶，袍襬落在大腿上段 | 約 7–8 丹視覺厚度的炭黑透膚連腳褲襪，窗光沿小腿映出柔和緞光 | **脫鞋，房裡沒有鞋**。雙腳略微錯開，腳跟與前掌踩實馬賽克地磚 | 鏡中門框映出同一處缺釉，門口卻空無一人 | **正式** `10.jpg`。以 v10B-2 為參考，由 `gpt-image-2.6-sunburst` 全幅重生原生 3840×2160，原尺寸轉存 sRGB JPEG（品質 97，4:4:4）。無損母檔 `_trials/10-singer-v10b-2-native-4k.png`，提示詞 `_trials/10-singer-v10b-2-native-4k-prompt.txt`，上一版正式檔備份 `_trials/10-before-v10b-2-native-4k.jpg`，空景備份 `_trials/10-before-character.jpg` |
 | `11` | 山景休息室。留空 | — | — | — | — | `11.jpg` |
 | `12` | 正午金廳全景。留空 | — | — | — | 廳是為沒來的宴會佈置的 | `12.jpg` |
 | `13` | 金廳近景。背四分之三停在吧台旁，右手輕搭檯沿，側臉望向雪窗。棕髮低髮髻 | 午夜藍單肩緞面短洋裝，細縫襬線收在大腿根部附近 | 膚色超薄連腳褲襪，約 7–8 丹的視覺厚度，迎窗側帶淡煙燻藍柔光 | **穿鞋**。藍黑絲絨露跟晚鞋，細緞帶、矮錐跟，兩鞋落點稍微錯開 | 拋光木地板只映出窗光與壁燈，鞋底有接觸陰影 | **正式** `13.jpg`。以 v11 C 為參考，由 `gpt-image-2.6-sunburst` 直接輸出 3840×2160，原尺寸轉存 JPEG。無損母檔 `_trials/13-ballroom-walk-a-redesign-v11-c-native-4k.png`，原空景備份 `_trials/13-before-v11-c-native.jpg` |
